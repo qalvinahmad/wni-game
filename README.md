@@ -12,7 +12,9 @@ Versi web dari board game satir **WNI Simulator**, dikerjakan sebagai proyek fre
 
 - 2–6 pemain bergantian di satu perangkat (hotseat), di laptop maupun ponsel, dengan foto wajah opsional dari webcam.
 - Papan segi lima 40 petak: kota yang bisa dibeli, pungli, tilang, tol, lapas, dan petak gajian.
-- Kartu Takdir dan Musibah, termasuk dek kartu berat yang terbuka setelah beberapa putaran.
+- 35 kartu Takdir dan 20 kartu Musibah, termasuk kartu stopwatch yang baru masuk setelah semua pemain dua putaran.
+- Dadu 3D, pion yang melompat petak demi petak, kamera yang mengikuti pion, kartu yang membalik, layar bergoyang saat musibah, banner giliran, dan konfeti saat gajian.
+- Efek suara dan musik latar orisinal (berganti lebih tegang di fase akhir), bisa dimatikan kapan saja.
 - Gajian tiap putaran, membangun rumah, sewa, tol, dan alur bangkrut yang langsung lanjut ke giliran berikutnya.
 - Tombol "Akhiri & hitung poin" untuk menutup permainan lebih awal dan menentukan juara dari poin.
 - Papan peringkat (poin, kekayaan, winrate) tersimpan di Supabase, atau di browser bila tanpa koneksi.
@@ -36,6 +38,11 @@ Versi web dari board game satir **WNI Simulator**, dikerjakan sebagai proyek fre
 | **Akhir permainan** | **Papan peringkat** | |
 | ![](assets/screenshots/d-7-gameover.png) | ![](assets/screenshots/d-8-leaderboard.png) | |
 
+| **Dadu 3D** | **Kamera mengikuti pion** | |
+| ![](assets/screenshots/d-9-dadu.png) | ![](assets/screenshots/d-10-kamera.png) | |
+| **Kartu Takdir** | **Kartu Musibah** | **Tier musibah (ponsel)** |
+| ![](assets/screenshots/d-11-takdir.png) | ![](assets/screenshots/d-12-musibah.png) | ![](assets/screenshots/m-4-musibah.png) |
+
 | Ponsel: beranda | Ponsel: papan | Ponsel: kontrol |
 |---|---|---|
 | ![](assets/screenshots/m-1-home.png) | ![](assets/screenshots/m-2-board.png) | ![](assets/screenshots/m-3-controls.png) |
@@ -48,8 +55,8 @@ React 19, TypeScript, TanStack Start (Vite + Nitro), Tailwind CSS 4, Supabase (p
 
 ## Status
 
-Versi 1.0, sudah dideploy dan masih dikembangkan bersama klien. Multiplayer daring antarperangkat direncanakan.
+Versi 1.1, sudah dideploy dan masih dikembangkan bersama klien. Multiplayer daring antarperangkat direncanakan.
 
 ## Kredit
 
-Konsep, aturan, dan nama WNI Simulator milik Hecticholic. Versi web dibuat oleh Alvin Ahmad.
+Konsep, aturan, dan nama WNI Simulator milik Hecticholic. Versi web dibuat oleh Alvin Ahmad. Suara klik keyboard: "Banana Split Stock" karya Akira (GPL-3.0).
