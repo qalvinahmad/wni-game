@@ -1,24 +1,24 @@
 # WNI Simulator Web
 
-Versi web dari board game satir **WNI Simulator**, dikerjakan sebagai proyek freelance untuk **Hecticholic**, pembuat board game aslinya. Main bersama 2–6 orang di satu layar: beli tanah, bangun rumah saat gajian, tarik kartu Takdir dan Musibah, dan bertahan selama mungkin. Juara 1 selalu negara, pemain berebut juara 2.
+The web version of the satirical board game **WNI Simulator**, built as a freelance project for **Hecticholic**, the maker of the original board game. Two to six people play on one screen: buy land, build houses on payday, draw Fate and Disaster cards, and hold out as long as you can. The state always comes first; players fight for second place.
 
 **Demo:** https://wni-game.vercel.app
 
 ![Promo](assets/promo.gif)
 
-> Repositori ini hanya etalase. Kode sumber ada di repositori privat milik pengembang dan klien.
+> This repository is a showcase only. The source code lives in a private repository owned by the developer and the client.
 
-## Fitur
+## Features
 
-- 2–6 pemain bergantian di satu perangkat (hotseat), di laptop maupun ponsel, dengan foto wajah opsional dari webcam.
-- Papan segi lima 40 petak: kota yang bisa dibeli, pungli, tilang, tol, lapas, dan petak gajian.
-- 35 kartu Takdir dan 20 kartu Musibah, termasuk kartu stopwatch yang baru masuk setelah semua pemain dua putaran.
-- Dadu 3D, pion yang melompat petak demi petak, kamera yang mengikuti pion, kartu yang membalik, layar bergoyang saat musibah, banner giliran, dan konfeti saat gajian.
-- Efek suara dan musik latar orisinal (berganti lebih tegang di fase akhir), bisa dimatikan kapan saja.
-- Gajian tiap putaran, membangun rumah, sewa, tol, dan alur bangkrut yang langsung lanjut ke giliran berikutnya.
-- Tombol "Akhiri & hitung poin" untuk menutup permainan lebih awal dan menentukan juara dari poin.
-- Papan peringkat (poin, kekayaan, winrate) tersimpan di Supabase, atau di browser bila tanpa koneksi.
-- Mesin permainan diuji dengan simulasi ribuan permainan acak: tidak ada giliran macet, saldo negatif, atau posisi di luar papan.
+- 2–6 players taking turns on one device (hotseat), on a laptop or a phone, with an optional webcam photo for each player.
+- A 40-square pentagon board: cities to buy, bribes, traffic fines, tolls, prison and payday squares.
+- 35 Fate cards and 20 Disaster cards, including a stopwatch card that only enters after every player has gone round twice.
+- 3D dice, pawns that hop square by square, a camera that follows the pawn, flipping cards, screen shake on disasters, turn banners and confetti on payday.
+- Original sound effects and background music (switching to a tenser track in the endgame), which can be muted at any time.
+- Salary every lap, house building, rent, tolls, and a bankruptcy flow that moves straight on to the next turn.
+- An "End and count points" button to finish early and decide the winner on points.
+- A leaderboard (points, wealth, win rate) stored in Supabase, or in the browser when offline.
+- The game engine is tested by simulating thousands of random games: no stuck turns, negative balances or positions off the board.
 
 ## Preview
 
@@ -28,35 +28,37 @@ Versi web dari board game satir **WNI Simulator**, dikerjakan sebagai proyek fre
 | ![](assets/previews/preview-3.png) | ![](assets/previews/preview-4.png) |
 | ![](assets/previews/preview-5.png) | ![](assets/previews/preview-6.png) |
 
-## Screenshot
+## Screenshots
 
-| Beranda | Papan | Beli tanah |
+The interface is in Indonesian.
+
+| Home | Board | Buying land |
 |---|---|---|
 | ![](assets/screenshots/d-1-home.png) | ![](assets/screenshots/d-2-board.png) | ![](assets/screenshots/d-3-buy.png) |
-| **Musibah** | **Gajian** | **Pertengahan** |
+| **Disaster** | **Payday** | **Mid-game** |
 | ![](assets/screenshots/d-4-musibah.png) | ![](assets/screenshots/d-5-payday.png) | ![](assets/screenshots/d-6-mid.png) |
-| **Akhir permainan** | **Papan peringkat** | |
+| **Game over** | **Leaderboard** | |
 | ![](assets/screenshots/d-7-gameover.png) | ![](assets/screenshots/d-8-leaderboard.png) | |
 
-| **Dadu 3D** | **Kamera mengikuti pion** | |
+| **3D dice** | **Camera following the pawn** | |
 | ![](assets/screenshots/d-9-dadu.png) | ![](assets/screenshots/d-10-kamera.png) | |
-| **Kartu Takdir** | **Kartu Musibah** | **Tier musibah (ponsel)** |
+| **Fate card** | **Disaster card** | **Disaster tiers (phone)** |
 | ![](assets/screenshots/d-11-takdir.png) | ![](assets/screenshots/d-12-musibah.png) | ![](assets/screenshots/m-4-musibah.png) |
 
-| Ponsel: beranda | Ponsel: papan | Ponsel: kontrol |
+| Phone: home | Phone: board | Phone: controls |
 |---|---|---|
 | ![](assets/screenshots/m-1-home.png) | ![](assets/screenshots/m-2-board.png) | ![](assets/screenshots/m-3-controls.png) |
 
-Nama pemain dan skor pada screenshot berasal dari permainan uji, bukan data pengguna.
+Player names and scores in the screenshots come from test games, not user data.
 
-## Teknologi
+## Built with
 
-React 19, TypeScript, TanStack Start (Vite + Nitro), Tailwind CSS 4, Supabase (papan peringkat dan foto pemain), Vercel.
+React 19, TypeScript, TanStack Start (Vite + Nitro), Tailwind CSS 4, Supabase (leaderboard and player photos), Vercel.
 
 ## Status
 
-Versi 1.1, sudah dideploy dan masih dikembangkan bersama klien. Multiplayer daring antarperangkat direncanakan.
+Version 1.1, deployed and still being developed with the client. Online multiplayer across devices is planned.
 
-## Kredit
+## Credits
 
-Konsep, aturan, dan nama WNI Simulator milik Hecticholic. Versi web dibuat oleh Alvin Ahmad. Suara klik keyboard: "Banana Split Stock" karya Akira (GPL-3.0).
+The concept, rules and name of WNI Simulator belong to Hecticholic. The web version was built by Alvin Ahmad. Keyboard click sound: "Banana Split Stock" by Akira (GPL-3.0).
